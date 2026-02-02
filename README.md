@@ -1,6 +1,6 @@
 # Automatic Irrigation System (IoT Based)
 
-Use this code to reconstruct your **BCA Final Year Project**. This project monitors soil moisture and automatically activates a water pump when the soil is dry. It also sends live data to the **Blynk App** via an ESP8266 NodeMCU.
+It is my **BCA Final Year Project**. This project monitors soil moisture and automatically activates a water pump when the soil is dry. It also sends live data to the **Blynk App** via an ESP8266 NodeMCU.
 
 ![Project Setup](project_setup.png)
 
